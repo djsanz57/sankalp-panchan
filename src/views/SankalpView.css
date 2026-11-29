@@ -1,0 +1,358 @@
+.sankalp-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+.sankalp-grid > * {
+  min-width: 0;
+}
+
+@media (min-width: 960px) {
+  .sankalp-grid {
+    grid-template-columns: 1fr 1.15fr;
+  }
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: var(--space-4);
+}
+
+.text-accent {
+  color: var(--accent);
+}
+
+.form-fields {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-bottom: var(--space-4);
+}
+
+@media (min-width: 560px) {
+  .form-fields {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.segmented-wrap {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  padding: 5px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface-subtle);
+  border: 1px solid var(--border);
+}
+
+.segmented-btn {
+  min-height: 40px;
+  min-width: 0;
+  padding: 0 6px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.segmented-btn.active {
+  background-color: var(--bg-surface);
+  color: var(--accent);
+  box-shadow: var(--shadow-xs);
+}
+
+.sankalp-output-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background:
+    radial-gradient(circle at 95% 10%, var(--accent-soft), transparent 48%),
+    var(--bg-surface);
+}
+
+.output-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: var(--space-4);
+}
+
+.sankalp-quote {
+  padding: var(--space-5);
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface-subtle);
+  border-left: 4px solid var(--accent);
+  font-size: 1.02rem;
+  line-height: 1.75;
+  color: var(--text-primary);
+  margin-bottom: var(--space-4);
+  overflow-wrap: anywhere;
+}
+
+.sankalp-meta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.reminder-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .reminder-form {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .reminder-date-field {
+    max-width: 200px;
+  }
+
+  .reminder-submit-btn {
+    min-height: 56px;
+    flex-shrink: 0;
+  }
+}
+
+.reminder-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.reminder-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface-subtle);
+  border: 1px solid var(--border);
+}
+
+.reminder-row.done .reminder-name {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+.reminder-toggle {
+  flex: 1;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  cursor: pointer;
+  min-height: 44px;
+}
+
+.check-done { color: var(--success); flex-shrink: 0; }
+.check-idle { color: var(--text-muted); flex-shrink: 0; }
+
+.reminder-name {
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Pre-Pooja & Shuddhikaran Mantras Section */
+.mantras-section {
+  margin-top: var(--space-5);
+}
+
+.mantras-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+@media (min-width: 900px) {
+  .mantras-header {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+.mantras-controls {
+  flex-shrink: 0;
+}
+
+.mantra-script-toggle {
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .mantra-script-toggle {
+    min-width: 280px;
+    width: auto;
+  }
+}
+
+.mantra-progress-bar-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: var(--space-5);
+}
+
+.mantra-progress-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.mantras-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 860px) {
+  .mantras-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.mantra-card {
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface-subtle);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.mantra-card.is-done {
+  border-color: rgba(4, 120, 87, 0.35);
+  background-color: var(--success-soft);
+}
+
+.mantra-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.mantra-title-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  flex: 1 1 180px;
+  min-width: 0;
+}
+
+.mantra-title-wrap > div {
+  min-width: 0;
+}
+
+.mantra-step-btn {
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-top: 2px;
+}
+
+.step-num-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: var(--bg-surface);
+  border: 1.5px solid var(--border-strong);
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mantra-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.25;
+}
+
+.mantra-copy-btn {
+  min-height: 34px;
+  padding: 0 12px;
+  font-size: 0.78rem;
+  flex-shrink: 0;
+}
+
+.mantra-instruction {
+  font-size: 0.83rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.mantra-verse-box {
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-surface);
+  border-left: 3.5px solid var(--accent);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mantra-sanskrit {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--text-primary);
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0;
+}
+
+.mantra-translit {
+  font-family: var(--font-sans);
+  font-size: 0.83rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0;
+}
+
+.mantra-meaning {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+  margin-top: auto;
+}

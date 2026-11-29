@@ -1,0 +1,171 @@
+.muhurat-calendar-section {
+  margin-bottom: var(--space-5);
+}
+
+.muhurat-cal-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: var(--space-4);
+}
+
+.muhurat-cal-controls {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  background-color: var(--bg-surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  padding: 4px;
+}
+
+.muhurat-cal-select {
+  min-height: 36px;
+  padding: 0 10px;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.calendar-day-btn.has-muhurat:not(.selected) {
+  border-color: rgba(234, 88, 12, 0.35);
+  background: linear-gradient(180deg, rgba(234, 88, 12, 0.06) 0%, var(--bg-surface-subtle) 100%);
+}
+
+.dot-vivah {
+  background-color: var(--accent);
+}
+
+.dot-upnayan {
+  background-color: var(--indigo);
+}
+
+.dot-sanskar {
+  background-color: var(--success);
+}
+
+.dot-kharmas {
+  background-color: var(--haldi);
+}
+
+.calendar-day-btn.is-kharmas:not(.selected) {
+  border-color: rgba(180, 83, 9, 0.35);
+  background: linear-gradient(180deg, var(--haldi-soft) 0%, var(--bg-surface-subtle) 100%);
+}
+
+.muhurat-day-sanskar-empty.is-kharmas-note {
+  border-style: solid;
+  border-color: rgba(180, 83, 9, 0.32);
+  background-color: var(--haldi-soft);
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.muhurat-sun-pill {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface-subtle);
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--space-4);
+}
+
+.muhurat-sun-pill span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.muhurat-day-sanskar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: var(--space-4);
+}
+
+.muhurat-day-sanskar-box {
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background-color: var(--accent-soft);
+  border: 1px solid rgba(234, 88, 12, 0.28);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.muhurat-day-sanskar-empty {
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface-subtle);
+  border: 1px dashed var(--border-strong);
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-4);
+}
+
+.muhurat-detail-windows {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.muhurat-cat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.muhurat-item-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.muhurat-item-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.muhurat-time-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background-color: var(--bg-surface-subtle);
+  padding: 5px 10px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border);
+}
+
+.muhurat-submeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin: 4px 0 8px 0;
+}
+
+.muhurat-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}

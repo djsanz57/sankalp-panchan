@@ -1,0 +1,75 @@
+.kharmas-banner-card {
+  margin-bottom: var(--space-5);
+  border-color: rgba(180, 83, 9, 0.25);
+  background:
+    radial-gradient(circle at 95% 10%, var(--haldi-soft), transparent 46%),
+    var(--bg-surface);
+}
+
+.kharmas-banner-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: var(--space-3);
+}
+
+.kharmas-title-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.text-warning {
+  color: var(--warning);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.kharmas-periods-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+@media (min-width: 700px) {
+  .kharmas-periods-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.kharmas-period-pill {
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface-subtle);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.kharmas-period-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.kharmas-period-top .badge {
+  white-space: normal;
+  line-height: 1.25;
+}
+
+.kharmas-period-dates {
+  font-size: 0.94rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.kharmas-period-action {
+  margin-top: auto;
+  padding-top: 4px;
+}

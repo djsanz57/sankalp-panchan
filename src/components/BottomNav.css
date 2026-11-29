@@ -1,0 +1,76 @@
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+  padding-bottom: env(safe-area-inset-bottom);
+  z-index: 50;
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.03);
+}
+
+@media (prefers-color-scheme: dark) {
+  .bottom-nav {
+    box-shadow: 0 -4px 20px rgba(0,0,0,0.3);
+  }
+}
+
+/* Ensure it stays constrained in our mobile view layout */
+#root .bottom-nav {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.bottom-nav-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 72px;
+  padding: 0 var(--space-2);
+}
+
+.nav-item {
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  flex: 1;
+  height: 100%;
+  cursor: pointer;
+  color: var(--text-secondary);
+  transition: color var(--transition-fast);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.icon-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 32px;
+  border-radius: 16px;
+  transition: background-color var(--transition-fast);
+}
+
+.nav-item.active .icon-wrapper {
+  background-color: var(--accent-light);
+}
+
+.nav-item.active {
+  color: var(--accent);
+}
+
+.nav-label {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  transition: font-weight var(--transition-fast);
+}
+
+.nav-item.active .nav-label {
+  font-weight: 700;
+}
